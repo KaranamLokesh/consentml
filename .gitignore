@@ -23,3 +23,6 @@ docs/superpowers/
 
 # forbidden-term list for the docs gate (never commit; public repo)
 .docs-forbidden-terms
+
+# Local tool settings
+**/.claude/settings.local.json
